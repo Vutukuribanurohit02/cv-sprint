@@ -1,0 +1,6 @@
+cv/
+__pycache__/
+*.pyc
+out_*.png
+live_*.png
+images/*.jpg
